@@ -63,3 +63,5 @@ def simulador_cajero():
 
 if __name__ == "__main__":
     simulador_cajero()
+
+# Se creo un simulador de cajero
